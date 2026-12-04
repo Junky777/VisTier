@@ -1,0 +1,8 @@
+{
+  "convnext": {"epochs": 20, "lr": 0.00005, "weight_decay": 0.01, "clip": 1, "batch": 1, "seed": 20260928},
+  "fetal": {"epochs": 60, "min_epochs": 10, "patience": 10, "min_delta": 0.0001, "lr": 0.0003, "weight_decay": 0.0001, "clip": 1, "batch": 20, "seed": 20261015},
+  "parent": {"epochs": 30, "lr": 0.001, "weight_decay": 0.0001, "clip": 5, "batch": 6, "seed": 20261012},
+  "landmark": {"epochs": 12, "lr": 0.0003, "weight_decay": 0.01, "clip": 1, "batch": 1, "seed": 20261012},
+  "locator": {"epochs": 240, "min_epochs": 25, "patience": 20, "min_delta": 0.0001, "lr": 0.0005, "adapter_lr": 0.0003, "weight_decay": 0, "clip": 10, "batch": 1, "seed": 20261012},
+  "ranker": {"epochs": 240, "min_epochs": 20, "patience": 12, "min_delta": 0.00001, "lr": 0.0003, "weight_decay": 0.01, "clip": 1, "batch": 8, "seed": 20261012}
+}
